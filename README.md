@@ -21,4 +21,4 @@ I build **multi-agent workflows, automation systems, and lightweight developer t
 
 ---
 
-> *Most of my production work lives in private repositories — enable "Private contributions" on GitHub or check out [`trj-protocol`](https://github.com/georgyputilin-ship-it/trj-protocol) for my public tooling.*
+> *Most of my production work lives in private repositories — check out [`trj-protocol`](https://github.com/georgyputilin-ship-it/trj-protocol) above for my public tooling.*
